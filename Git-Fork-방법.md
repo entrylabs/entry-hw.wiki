@@ -5,6 +5,6 @@
 --
 
 ##### GitHub 기본사용법
-1. [깃허브를 이용하는 전체 흐름 1. 이해하기 #1](http://blog.outsider.ne.kr/865)
+1. [깃허브를 이용하는 전체 흐름 이해하기 #1](http://blog.outsider.ne.kr/865)
 1. [깃허브를 이용하는 전체 흐름 이해하기 #2](http://blog.outsider.ne.kr/866)
 1. [깃허브로 남의 프로젝트에 감놓고 배놓기](http://dogfeet.github.io/articles/2012/how-to-github.html)
