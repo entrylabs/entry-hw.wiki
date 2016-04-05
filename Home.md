@@ -12,3 +12,4 @@
 --
 **Advanced:**
 * [모듈추가](https://github.com/entrylabs/entry-hw/wiki/%EB%AA%A8%EB%93%88-%EC%B6%94%EA%B0%80)
+* [블록추가](https://github.com/entrylabs/entry-hw/wiki/%EB%B8%94%EB%A1%9D%EC%B6%94%EA%B0%80)
