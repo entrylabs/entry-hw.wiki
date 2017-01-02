@@ -1,6 +1,6 @@
 ## 문서 페이지를 새로 만들었습니다. 새로운 페이지에서 문서확인 부탁드립니다.
 ## ~~[http://entrylabs.github.io/entry-hw/](http://entrylabs.github.io/entry-hw/)~~
-## [http://entrylabs.github.io/entry-hw/](http://entrylabs.github.io/entry-hw/)
+## [http://entrylabs.github.io/docs/](http://entrylabs.github.io/docs/)
 
 ---
 <br/>
