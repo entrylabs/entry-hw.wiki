@@ -1,30 +1,27 @@
-## 문서 페이지를 새로 만들었습니다. 새로운 페이지에서 문서확인 부탁드립니다.
-## ~~[http://entrylabs.github.io/entry-hw/](http://entrylabs.github.io/entry-hw/)~~
-## [http://entrylabs.github.io/docs/](http://entrylabs.github.io/docs/)
+## 엔트리 하드웨어 공식 가이드
 
----
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
+- 하드웨어 연결프로그램을 만들때 필요한 부분들이 문서화 되어 있습니다.
+- 깃헙 사용법, entry-hw의 세팅방법, 블록 개발방법 등이 가이드되어 있습니다.
+- 링크 : http://entrylabs.github.io/docs/
 
-하드웨어 연결프로그램을 만들때 필요한 부분들이 문서화 했습니다.
+<br>
 
-잘모를실때는 아래의 문서들을 확인해 주세요.
+## PR 이후 가이드
 
---
+- PR이후 배포일정, 본인의 PR의 진행현황 등이 궁금하시다면 '배포이슈' 라벨이 붙은 이슈를 체크 부탁드립니다.
+- ex) 23년 9월 배포. 1.9.46 이슈 : https://github.com/entrylabs/entry-hw/issues/663
 
-**Overview:**
-* [시작하기](https://github.com/entrylabs/entry-hw/wiki/%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
-* [기본적인 하드웨어 등록 절차 및 방법](https://github.com/entrylabs/entry-hw/wiki/%EA%B8%B0%EB%B3%B8%EC%A0%81%EC%9D%B8-%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EB%93%B1%EB%A1%9D-%EC%A0%88%EC%B0%A8-%EB%B0%8F-%EB%B0%A9%EB%B2%95)
-* [Git Fork 방법](https://github.com/entrylabs/entry-hw/wiki/Git-Fork-%EB%B0%A9%EB%B2%95)  
+<br>
 
---
-**Advanced:**
-* [모듈추가](https://github.com/entrylabs/entry-hw/wiki/%EB%AA%A8%EB%93%88-%EC%B6%94%EA%B0%80)
-* [블록추가](https://github.com/entrylabs/entry-hw/wiki/%EB%B8%94%EB%A1%9D%EC%B6%94%EA%B0%80)
+## 기타 질문
+
+질문의 종류별로 문의를 부탁드립니다.
+
+**[운영에 관한 질문]**
+
+  - 엔트리 고객센터(entry@connect.or.kr) 로 문의 부탁드립니다.
+
+**[기술적인 질문]**
+
+  - github에서 @Tnks2U 계정에 코멘트를 주세요.
+  - 엔트리 하드웨어 메일([dl_entry_hw@nts-corp.com](mailto:dl_entry_hw@nts-corp.com)) 로 문의 부탁드립니다.
