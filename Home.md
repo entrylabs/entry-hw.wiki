@@ -9,6 +9,7 @@
 ## PR 이후 가이드
 
 - PR이후 배포일정, 본인의 PR의 진행현황 등이 궁금하시다면 '배포이슈' 라벨이 붙은 이슈를 체크 부탁드립니다.
+- 이슈 페이지에서 우측하단에 Notifications 를 subscribe로 체크하시면, 변경사항이 생길때마다 알림을 받아보실 수 있습니다.
 - ex) 23년 9월 배포. 1.9.46 이슈 : https://github.com/entrylabs/entry-hw/issues/663
 
 <br>
